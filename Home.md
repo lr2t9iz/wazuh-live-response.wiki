@@ -1,1 +1,1 @@
-Welcome to the wazuh-live-response wiki!
+# Welcome to the Wazuh Live Response (WLR) wiki!
