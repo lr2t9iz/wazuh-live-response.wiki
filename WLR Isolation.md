@@ -28,6 +28,10 @@ PUT /active-response?agents_list=001
   }
 }
 ```
+- `?agents_list=001`: Specifies the ID of the agent to be isolated, according to the Wazuh [API](https://documentation.wazuh.com/current/user-manual/api/reference.html) documentation, this parameter can accept a list of agent IDs to apply the action to multiple agents simultaneously.
+
+<br>
+
 - `command`: Executes the isolation.exe binary, the `!` is required before the command for proper execution in Wazuh.
 - `arguments`: List of IP addresses that are allowed for communication, such as the Wazuh server and another necessary host.
 - `alert.data.action`: Specifies the action to be performed (**isolate** or **release**).
